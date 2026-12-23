@@ -327,8 +327,8 @@
       "Version": "2.0.0",
       "Source": "git",
       "RemoteType": "git",
-      "RemoteUrl": "https://github.com/brews/rstat_emulandice2",
-      "RemoteRef": "e76b0a9bdb7c75ef9e897e205ac688ab641c1e0d"
+      "RemoteUrl": "https://github.com/tamsinedwards/emulandice2",
+      "RemoteRef": "bb23d571728dcb9835b3a35228b52772e2c7cd35"
     },
     "foreign": {
       "Package": "foreign",
