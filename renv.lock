@@ -328,7 +328,7 @@
       "Source": "git",
       "RemoteType": "git",
       "RemoteUrl": "https://github.com/tamsinedwards/emulandice2",
-      "RemoteRef": "52b9e4aadd1d34bd46bed581e785ee15f03fc7d0"
+      "RemoteRef": "bb23d571728dcb9835b3a35228b52772e2c7cd35"
     },
     "foreign": {
       "Package": "foreign",
