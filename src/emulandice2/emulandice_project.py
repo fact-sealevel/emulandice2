@@ -197,7 +197,8 @@ def emulandice_steer(
     rscript_cmd = [
         "bash",
         "-c",
-        """Rscript $(Rscript -e 'cat(system.file("main.R",package = "emulandice2"))')""",
+        """Rscript "$(Rscript -e 'cat(system.file("main.R",package = "emulandice2"))')" "$@" """,
+        "emulandice2",
         *arguments,
     ]
 
